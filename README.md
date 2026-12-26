@@ -12,3 +12,13 @@ CentraAtom is an independent AI and software company focused on building practic
 
 ## Status
 Early-stage / actively evolving. Documentation, architecture notes, and release milestones will be added as modules mature.
+> **Current focus:** Connecting Valence to the everyday interface and testing real daily flows.
+
+## Progress & Roadmap
+
+- [x] **Foundation:** Created CentraAtom identity and repository structure
+- [x] **Backend & Core Setup:** Built the core foundations and backend (working)
+- [ ] **Valence Integration:** Connect Valence to the backend and stabilize responses
+- [ ] **Everyday Modules:** First practical daily-use utility (early prototype)
+- [ ] **Comfort & Polish:** Simpler UI/UX flow and clear setup guide
+- [ ] **Next Milestones:** Gather real user feedback and expand modules
